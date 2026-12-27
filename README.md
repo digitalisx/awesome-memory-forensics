@@ -69,6 +69,7 @@ extraction of digital artifacts from volatile memory (RAM) samples. (***Deprecat
 - [VolWeb](https://github.com/k1nd0ne/VolWeb) - Collaborative web platform built on Volatility 3 for memory analysis, with case management, process tree visualization and evidence storage.
 - [Orochi](https://github.com/LDO-CERT/orochi) - Django-based web GUI for Volatility 3 that lets multiple analysts work on the same memory dumps.
 - [Volatility Workbench](https://www.osforensics.com/tools/volatility-workbench.html) - Free, open source Windows GUI for Volatility 3 from PassMark.
+- [Volati Elite](https://github.com/serrr666/volati-elite) - GUI for Volatility 3 on Windows with reusable plugin batches, cross-plugin process analysis, filterable timelines, and evidence-linked case notes with Markdown export.
 - [mquire](https://github.com/trailofbits/mquire) - Trail of Bits' Linux memory forensics tool that uses the kernel's embedded BTF and kallsyms, so no external debug symbols or profiles are required.
 - [memflow](https://github.com/memflow/memflow) - Rust framework for physical memory introspection that reads from memory dumps, live VMs and DMA hardware through pluggable connectors.
 - [Volatility MCP Server](https://github.com/bornpresident/Volatility-MCP-Server) - Model Context Protocol (MCP) server that exposes Volatility 3 plugins to LLM clients for AI-assisted memory analysis.
